@@ -1,0 +1,24 @@
+{
+  "name": "GridNG — Live Nigeria Traffic Telemetry",
+  "short_name": "GridNG",
+  "description": "Continuous live traffic and mobility telemetry stream across Nigeria.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b1016",
+  "theme_color": "#0b1016",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/twitter/twemoji/master/assets/72x72/1f6a6.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    },
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='96' fill='%230b1016'/><path d='M120 380 L220 140 L292 140 L392 380' stroke='%2322c55e' stroke-width='28' fill='none' stroke-linecap='round'/><circle cx='256' cy='256' r='26' fill='%23f59e0b'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
